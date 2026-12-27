@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>SONRA</title>
+<style>
+  body{margin:0;background:#020306;font-family:'Segoe UI',Roboto,Arial,sans-serif;display:flex;justify-content:center;padding:24px 12px}
+  main{width:100%;max-width:560px;background:#0a0a0f;border:1px solid #4a2e1a;border-radius:20px;overflow:hidden;text-align:center;align-self:flex-start}
+  img{display:block;width:100%;height:auto;border-bottom:2px solid #a9642f}
+  h1{margin:0;padding:30px 24px 0;font-size:22px;color:#ffe9d2}
+  p{margin:0;padding:12px 30px 34px;font-size:15px;line-height:1.65;color:#c3b8ae}
+</style>
+</head>
+<body>
+<main>
+  <img src="https://auzgsamttodagowcwxww.supabase.co/storage/v1/object/public/eposta/SONRA%20mail%20ekrani.png" alt="SONRA">
+  <h1 id="baslik">Hesabın onaylandı</h1>
+  <p id="yazi">Yıldızın kuruldu. Oyuna dönüp e-posta adresin ve şifrenle giriş yap.</p>
+</main>
+<script>
+  // Süresi dolmuş ya da kullanılmış bağlantıda Supabase adrese "error" ekler.
+  if (/[?#&]error(_code)?=/.test(location.href)) {
+    document.getElementById("baslik").textContent = "Bağlantı geçersiz";
+    document.getElementById("yazi").textContent = "Bu bağlantının süresi dolmuş ya da daha önce kullanılmış. Oyundan giriş yapmayı dene; olmazsa yeni bir bağlantı iste.";
+  }
+</script>
+</body>
+</html>
